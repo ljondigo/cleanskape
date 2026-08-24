@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>CleanSkape | Commercial Property Care</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700&amp;family=Work+Sans:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "inverse-primary": "#a1d494",
+                    "on-error-container": "#93000a",
+                    "on-tertiary-fixed": "#2d1604",
+                    "on-tertiary": "#ffffff",
+                    "surface-container-highest": "#e1e3e4",
+                    "surface-variant": "#e1e3e4",
+                    "surface": "#f8f9fa",
+                    "inverse-surface": "#2e3132",
+                    "secondary-fixed-dim": "#90cdfd",
+                    "tertiary": "#4f321d",
+                    "on-tertiary-container": "#e6ba9d",
+                    "on-secondary-fixed": "#001e30",
+                    "on-primary-fixed-variant": "#23501e",
+                    "tertiary-container": "#694932",
+                    "surface-dim": "#d9dadb",
+                    "secondary-fixed": "#cae6ff",
+                    "on-error": "#ffffff",
+                    "on-tertiary-fixed-variant": "#5f402a",
+                    "outline": "#72796e",
+                    "primary": "#154212",
+                    "secondary-container": "#90cdfd",
+                    "primary-fixed-dim": "#a1d494",
+                    "error-container": "#ffdad6",
+                    "on-surface-variant": "#42493e",
+                    "primary-container": "#2d5a27",
+                    "surface-container": "#edeeef",
+                    "on-secondary-container": "#025881",
+                    "on-primary-container": "#9dd090",
+                    "on-background": "#191c1d",
+                    "surface-tint": "#3b6934",
+                    "surface-bright": "#f8f9fa",
+                    "on-primary-fixed": "#002201",
+                    "tertiary-fixed-dim": "#eabda0",
+                    "on-secondary": "#ffffff",
+                    "error": "#ba1a1a",
+                    "on-primary": "#ffffff",
+                    "tertiary-fixed": "#ffdcc6",
+                    "outline-variant": "#c2c9bb",
+                    "surface-container-high": "#e7e8e9",
+                    "inverse-on-surface": "#f0f1f2",
+                    "surface-container-low": "#f3f4f5",
+                    "background": "#f8f9fa",
+                    "on-secondary-fixed-variant": "#004b70",
+                    "on-surface": "#191c1d",
+                    "secondary": "#1c648e",
+                    "surface-container-lowest": "#ffffff",
+                    "primary-fixed": "#bcf0ae"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "md": "24px",
+                    "margin-desktop": "64px",
+                    "xl": "80px",
+                    "sm": "12px",
+                    "lg": "48px",
+                    "xs": "4px",
+                    "margin-mobile": "16px",
+                    "gutter": "24px",
+                    "base": "8px"
+            },
+            "fontFamily": {
+                    "headline-md": ["Plus Jakarta Sans"],
+                    "headline-lg": ["Plus Jakarta Sans"],
+                    "label-md": ["Work Sans"],
+                    "body-md": ["Work Sans"],
+                    "body-lg": ["Work Sans"],
+                    "display-lg": ["Plus Jakarta Sans"]
+            },
+            "fontSize": {
+                    "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                    "headline-lg": ["32px", {"lineHeight": "40px", "fontWeight": "600"}],
+                    "label-md": ["14px", {"lineHeight": "20px", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                    "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                    "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                    "display-lg": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .ambient-card {
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.04);
+            border: 1px solid rgba(79, 50, 29, 0.1);
+        }
+        .btn-shadow {
+            box-shadow: 0 2px 0 #0d2a0b;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background font-body-md">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-surface/90 backdrop-blur-md shadow-sm">
+<div class="flex justify-between items-center px-margin-desktop py-base max-w-[1280px] mx-auto w-full">
+<div class="flex items-center gap-base">
+<span class="material-symbols-outlined text-primary text-3xl" data-icon="eco">eco</span>
+<h1 class="font-display-lg text-primary tracking-tight text-[28px] leading-tight">CleanSkape</h1>
+</div>
+<nav class="hidden md:flex gap-lg items-center">
+<a class="text-on-surface-variant hover:text-primary transition-colors font-label-md" href="#">Residential</a>
+<a class="text-primary font-bold border-b-2 border-primary font-label-md" href="#">Commercial</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-label-md" href="#">Landscaping</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-label-md" href="#">Contact</a>
+<button class="bg-primary text-on-primary px-md py-xs rounded-lg font-label-md transition-all duration-300 ease-in-out active:scale-95 btn-shadow">Get Quote</button>
+</nav>
+<button class="md:hidden text-primary">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</header>
+<main class="pt-[72px]">
+<!-- Hero Section -->
+<section class="relative h-[751px] flex items-center overflow-hidden">
+<div class="absolute inset-0 z-0">
+<div class="w-full h-full bg-cover bg-center" data-alt="A wide-angle, high-resolution architectural photograph of a modern commercial glass skyscraper in Nairobi's financial district. The foreground features impeccably maintained, lush green lawns and perfectly manicured ornamental bushes. The lighting is bright and crisp, reflecting the morning sun off the glass facade, creating a clean and corporate atmosphere. The overall style is professional and high-end, utilizing the brand's primary forest green and sky blue tones in the reflections." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCaGs1QgJwcmRKP1BE_P6IPu0jMekwcLu9mJAE4jOAKtlYo12-Yvb_W1QUYCE22kbgEqImP9Un3dYqbS5uWrHgXazyHN6pEWVff9XODtOhvEpc_1q-7n3fIJoP0hU8iymJK_K0vjp4BNXzfVytKrIXPJB1c-qdepvHyNWVv1jy3OSyCM-LaIELCBv-fBF3pt4FSJ1XoAvMiwT0cziQ-nvg01jXvq4i4en1B5ySlARsGkIcckageg-P0yA')">
+</div>
+<div class="absolute inset-0 bg-gradient-to-r from-background via-background/40 to-transparent"></div>
+</div>
+<div class="relative z-10 px-margin-desktop max-w-[1280px] mx-auto w-full">
+<div class="max-w-2xl">
+<span class="inline-block bg-secondary-container text-on-secondary-container px-sm py-1 rounded-full text-label-md mb-md">PREMIUM FACILITY SOLUTIONS</span>
+<h2 class="font-display-lg text-display-lg text-primary mb-md">Comprehensive Commercial Property Care</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-lg leading-relaxed">Elevating East Africa's corporate environments through meticulous interior sanitation and sustainable exterior landscaping. We define the standard for regional excellence.</p>
+<div class="flex flex-wrap gap-md">
+<button class="bg-primary text-on-primary px-lg py-md rounded-xl font-label-md btn-shadow hover:opacity-90 transition-all">Inquire Now</button>
+<button class="border-2 border-secondary text-secondary px-lg py-md rounded-xl font-label-md hover:bg-secondary/5 transition-all">View Portfolios</button>
+</div>
+</div>
+</div>
+</section>
+<!-- Regional Presence Section -->
+<section class="bg-surface-container-low py-xl">
+<div class="px-margin-desktop max-w-[1280px] mx-auto">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-xl items-center">
+<div>
+<h3 class="font-headline-lg text-headline-lg text-primary mb-md">Serving East Africa</h3>
+<p class="font-body-md text-on-surface-variant mb-lg">Our logistical network spans the heart of the East African Community. From the tech hubs of Kenya to the industrial centers of Tanzania and Uganda, we provide consistent, high-standard maintenance regardless of geography.</p>
+<div class="grid grid-cols-2 gap-md">
+<div class="flex items-center gap-sm">
+<span class="material-symbols-outlined text-primary-container" style="font-variation-settings: 'FILL' 1;">location_on</span>
+<span class="font-label-md">Nairobi, Kenya HQ</span>
+</div>
+<div class="flex items-center gap-sm">
+<span class="material-symbols-outlined text-primary-container" style="font-variation-settings: 'FILL' 1;">location_on</span>
+<span class="font-label-md">Kampala, Uganda</span>
+</div>
+<div class="flex items-center gap-sm">
+<span class="material-symbols-outlined text-primary-container" style="font-variation-settings: 'FILL' 1;">location_on</span>
+<span class="font-label-md">Dar es Salaam, TZ</span>
+</div>
+<div class="flex items-center gap-sm">
+<span class="material-symbols-outlined text-primary-container" style="font-variation-settings: 'FILL' 1;">location_on</span>
+<span class="font-label-md">Kigali, Rwanda</span>
+</div>
+</div>
+</div>
+<div class="rounded-xl overflow-hidden shadow-xl h-96 ambient-card">
+<div class="w-full h-full" data-location="East Africa" style=""></div>
+</div>
+</div>
+</div>
+</section>
+<!-- Services Bento Grid -->
+<section class="py-xl">
+<div class="px-margin-desktop max-w-[1280px] mx-auto">
+<div class="text-center mb-xl">
+<h3 class="font-headline-lg text-headline-lg text-primary">Specialized Commercial Services</h3>
+<p class="font-body-md text-on-surface-variant max-w-xl mx-auto mt-base">Engineered for large-scale operations and high-traffic corporate environments.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter">
+<!-- Service 1: Office Cleaning -->
+<div class="md:col-span-8 group relative overflow-hidden rounded-xl bg-white ambient-card flex flex-col md:flex-row min-h-[400px]">
+<div class="md:w-1/2 overflow-hidden">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="A professional cleaning team in subtle forest green uniforms using high-end, eco-friendly equipment to sanitize a spacious, modern open-plan office. The setting includes polished concrete floors, ergonomic furniture, and large glass partitions. The lighting is soft and natural, emphasizing a hygienic and organized workspace. Corporate modern aesthetic with a clean, airy feel." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCDBCuly-3-u1QfLJyFhiNeCp3964GGjjamVdNTJf2ZdPt1tmUWeb7kmRzmm33FcGBDyyBDwtiQjqppSsIlTkmeMJsqjN6OANMoArIv0HHUAZDrZtMyEg5BudUwBfoFxYTlkDNGej9oxd1cWJxSJRfmk0lEGNzvZg4A1CosBVo_8A1HBnmy8tE7-gWaWw828QhtyV8oNI7qgK1HDEGIP-LkoU-8XDOTt_8REuJYBC_a0aNWdHIO-2eP-w"/>
+</div>
+<div class="md:w-1/2 p-lg flex flex-col justify-center">
+<span class="text-primary font-label-md mb-xs">HYGIENE</span>
+<h4 class="font-headline-md text-headline-md mb-sm">Office Cleaning</h4>
+<p class="font-body-md text-on-surface-variant mb-md">Daily maintenance and deep-cleaning protocols for Grade A office spaces and corporate headquarters.</p>
+<ul class="space-y-2 mb-lg">
+<li class="flex items-center gap-xs text-sm"><span class="material-symbols-outlined text-primary text-[18px]">check_circle</span> High-touch point disinfection</li>
+<li class="flex items-center gap-xs text-sm"><span class="material-symbols-outlined text-primary text-[18px]">check_circle</span> Eco-friendly solvent usage</li>
+<li class="flex items-center gap-xs text-sm"><span class="material-symbols-outlined text-primary text-[18px]">check_circle</span> HEPA-filter vacuuming</li>
+</ul>
+</div>
+</div>
+<!-- Service 2: Industrial Sanitation -->
+<div class="md:col-span-4 group bg-surface-container-high rounded-xl p-lg ambient-card flex flex-col justify-between">
+<div>
+<div class="w-12 h-12 bg-primary-container rounded-lg flex items-center justify-center mb-md">
+<span class="material-symbols-outlined text-on-primary-container">science</span>
+</div>
+<h4 class="font-headline-md text-headline-md mb-sm">Industrial Sanitation</h4>
+<p class="font-body-md text-on-surface-variant">Specialized protocols for warehouses, factories, and cold storage facilities.</p>
+</div>
+<button class="text-primary font-bold flex items-center gap-xs mt-lg group-hover:gap-md transition-all">
+                            Learn More <span class="material-symbols-outlined">arrow_forward</span>
+</button>
+</div>
+<!-- Service 3: Commercial Landscaping -->
+<div class="md:col-span-4 group relative overflow-hidden rounded-xl bg-primary text-on-primary p-lg ambient-card flex flex-col justify-between">
+<div class="relative z-10">
+<h4 class="font-headline-md text-headline-md mb-sm">Commercial Landscaping</h4>
+<p class="text-on-primary-container opacity-90">First impressions start at the perimeter. Design and upkeep for corporate campuses.</p>
+</div>
+<div class="absolute bottom-0 right-0 opacity-20 transform translate-y-1/4 translate-x-1/4 group-hover:scale-110 transition-transform duration-500">
+<span class="material-symbols-outlined text-[200px]" data-icon="park">park</span>
+</div>
+<button class="relative z-10 bg-on-primary-container text-primary px-md py-xs rounded-lg font-label-md w-fit mt-lg">Case Studies</button>
+</div>
+<!-- Service 4: Facilities Management -->
+<div class="md:col-span-8 group relative overflow-hidden rounded-xl bg-white ambient-card flex flex-col md:flex-row-reverse min-h-[400px]">
+<div class="md:w-1/2 overflow-hidden">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="A sophisticated facilities management control room with sleek monitors displaying building diagnostics and garden irrigation schedules. A manager in a smart corporate polo stands confidently observing. The aesthetic is tech-forward and pristine, with cool blue and deep green highlights. High-end, precise, and professional atmosphere." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCVGQh-bWjONItEaEUuB0MnVSG4w3FsEyWMLrn0cPkpkGLKQxRWJeghKU4CRWnBJILEOrfzrEwKLAEhkA1eiphymYgxrW-xJxrZXw7-XJXghVRSCqfXk2cCkWkQ-djRa3l9tCfFknLtHj0ThfSlXiX7h_E2BL-rftj_1JiJ_OD4VgMk6QmfJYi0AIGPfu5veLfsZxfsna3jlnn8idmdUAvl7vjhOiDHFNIcpqHye-D2N6moIcuJodJFkQ"/>
+</div>
+<div class="md:w-1/2 p-lg flex flex-col justify-center">
+<span class="text-secondary font-label-md mb-xs">STRATEGY</span>
+<h4 class="font-headline-md text-headline-md mb-sm">Facilities Management</h4>
+<p class="font-body-md text-on-surface-variant mb-md">Integrated oversight of all hard and soft services to ensure operational continuity.</p>
+<div class="flex gap-md">
+<div class="text-center p-md bg-surface-container rounded-xl flex-1">
+<div class="text-primary font-bold text-headline-md">24/7</div>
+<div class="text-xs font-label-md">Support</div>
+</div>
+<div class="text-center p-md bg-surface-container rounded-xl flex-1">
+<div class="text-primary font-bold text-headline-md">100%</div>
+<div class="text-xs font-label-md">Audit Trail</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Inquiry Form -->
+<section class="py-xl bg-surface">
+<div class="px-margin-desktop max-w-[1000px] mx-auto">
+<div class="bg-surface-container-lowest rounded-2xl p-lg md:p-[64px] shadow-lg border border-outline-variant">
+<div class="text-center mb-lg">
+<h3 class="font-headline-lg text-headline-lg text-primary mb-sm">Request a Corporate Proposal</h3>
+<p class="font-body-md text-on-surface-variant">Our accounts managers will provide a tailored site assessment and quotation within 48 hours.</p>
+</div>
+<form class="grid grid-cols-1 md:grid-cols-2 gap-md">
+<div class="space-y-xs">
+<label class="font-label-md text-tertiary">Company Name</label>
+<input class="w-full rounded-xl border-outline-variant focus:border-secondary focus:ring-secondary/20 p-md bg-surface-bright" placeholder="e.g. Acme Tech Solutions" type="text"/>
+</div>
+<div class="space-y-xs">
+<label class="font-label-md text-tertiary">Work Email</label>
+<input class="w-full rounded-xl border-outline-variant focus:border-secondary focus:ring-secondary/20 p-md bg-surface-bright" placeholder="name@company.com" type="email"/>
+</div>
+<div class="space-y-xs">
+<label class="font-label-md text-tertiary">Service Category</label>
+<select class="w-full rounded-xl border-outline-variant focus:border-secondary focus:ring-secondary/20 p-md bg-surface-bright">
+<option>Integrated Facilities Management</option>
+<option>Office Cleaning Contract</option>
+<option>Commercial Landscaping</option>
+<option>Industrial Sanitation</option>
+</select>
+</div>
+<div class="space-y-xs">
+<label class="font-label-md text-tertiary">Primary Region</label>
+<select class="w-full rounded-xl border-outline-variant focus:border-secondary focus:ring-secondary/20 p-md bg-surface-bright">
+<option>Kenya (HQ)</option>
+<option>Uganda</option>
+<option>Tanzania</option>
+<option>Rwanda</option>
+</select>
+</div>
+<div class="md:col-span-2 space-y-xs">
+<label class="font-label-md text-tertiary">Project Brief</label>
+<textarea class="w-full rounded-xl border-outline-variant focus:border-secondary focus:ring-secondary/20 p-md bg-surface-bright" placeholder="Briefly describe your facility size and specific requirements..." rows="4"></textarea>
+</div>
+<div class="md:col-span-2 flex justify-center mt-md">
+<button class="bg-primary text-on-primary px-[64px] py-md rounded-xl font-label-md btn-shadow hover:scale-[1.02] active:scale-95 transition-all w-full md:w-auto" type="submit">
+                                Send Inquiry
+                            </button>
+</div>
+</form>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full rounded-t-xl bg-inverse-surface text-on-tertiary-container mt-xl">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-gutter px-margin-desktop py-xl max-w-[1280px] mx-auto w-full">
+<div class="space-y-md">
+<h2 class="font-headline-md text-on-tertiary">CleanSkape</h2>
+<p class="text-surface-variant text-sm">Defining excellence in property maintenance across East Africa's most prestigious commercial spaces.</p>
+<div class="flex gap-sm">
+<a class="w-8 h-8 rounded-full bg-surface-variant/10 flex items-center justify-center hover:bg-primary transition-all" href="#">
+<span class="material-symbols-outlined text-sm">public</span>
+</a>
+<a class="w-8 h-8 rounded-full bg-surface-variant/10 flex items-center justify-center hover:bg-primary transition-all" href="#">
+<span class="material-symbols-outlined text-sm">mail</span>
+</a>
+</div>
+</div>
+<div>
+<h4 class="text-on-tertiary font-bold mb-md">Services</h4>
+<ul class="space-y-sm">
+<li><a class="text-surface-variant hover:text-on-tertiary-container transition-colors" href="#">Residential</a></li>
+<li><a class="text-primary-fixed font-semibold transition-colors" href="#">Commercial</a></li>
+<li><a class="text-surface-variant hover:text-on-tertiary-container transition-colors" href="#">Landscaping</a></li>
+<li><a class="text-surface-variant hover:text-on-tertiary-container transition-colors" href="#">Facilities Management</a></li>
+</ul>
+</div>
+<div>
+<h4 class="text-on-tertiary font-bold mb-md">Locations</h4>
+<ul class="space-y-sm">
+<li><a class="text-surface-variant hover:text-on-tertiary-container transition-colors" href="#">Kenya HQ</a></li>
+<li><a class="text-surface-variant hover:text-on-tertiary-container transition-colors" href="#">Uganda Regional</a></li>
+<li><a class="text-surface-variant hover:text-on-tertiary-container transition-colors" href="#">Tanzania Depot</a></li>
+<li><a class="text-surface-variant hover:text-on-tertiary-container transition-colors" href="#">Rwanda Office</a></li>
+</ul>
+</div>
+<div>
+<h4 class="text-on-tertiary font-bold mb-md">Contact</h4>
+<ul class="space-y-sm text-surface-variant">
+<li class="flex items-center gap-sm"><span class="material-symbols-outlined text-[18px]">call</span> +254 700 000000</li>
+<li class="flex items-center gap-sm"><span class="material-symbols-outlined text-[18px]">location_on</span> Westlands, Nairobi</li>
+<li><a class="text-primary-fixed underline-offset-4 hover:underline" href="#">Support Portal</a></li>
+</ul>
+</div>
+</div>
+<div class="border-t border-outline/10 py-md text-center px-margin-desktop">
+<p class="text-surface-variant text-sm">© 2024 CleanSkape Property Care. All rights reserved. East Africa Operations.</p>
+</div>
+</footer>
+<script>
+        // Micro-interaction for smooth scrolling or hover effects can be added here
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+
+        // Simple reveal animation on scroll
+        const observerOptions = {
+            threshold: 0.1
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('opacity-100', 'translate-y-0');
+                    entry.target.classList.remove('opacity-0', 'translate-y-8');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.ambient-card').forEach(el => {
+            el.classList.add('transition-all', 'duration-700', 'opacity-0', 'translate-y-8');
+            observer.observe(el);
+        });
+    </script>
+</body></html>

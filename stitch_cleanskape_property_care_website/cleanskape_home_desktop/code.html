@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>CleanSkape | Premium Property Care East Africa</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700&amp;family=Work+Sans:wght@400;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "secondary-fixed-dim": "#90cdfd",
+                        "tertiary-container": "#694932",
+                        "tertiary-fixed-dim": "#eabda0",
+                        "outline": "#72796e",
+                        "primary-fixed-dim": "#a1d494",
+                        "primary": "#154212",
+                        "on-tertiary-container": "#e6ba9d",
+                        "secondary": "#1c648e",
+                        "on-tertiary-fixed": "#2d1604",
+                        "error": "#ba1a1a",
+                        "outline-variant": "#c2c9bb",
+                        "tertiary": "#4f321d",
+                        "on-surface": "#191c1d",
+                        "on-primary-container": "#9dd090",
+                        "on-secondary-fixed-variant": "#004b70",
+                        "inverse-primary": "#a1d494",
+                        "inverse-on-surface": "#f0f1f2",
+                        "surface-dim": "#d9dadb",
+                        "on-error": "#ffffff",
+                        "surface-container-low": "#f3f4f5",
+                        "surface": "#f8f9fa",
+                        "on-secondary-fixed": "#001e30",
+                        "on-error-container": "#93000a",
+                        "primary-fixed": "#bcf0ae",
+                        "error-container": "#ffdad6",
+                        "surface-tint": "#3b6934",
+                        "secondary-fixed": "#cae6ff",
+                        "secondary-container": "#90cdfd",
+                        "on-primary-fixed": "#002201",
+                        "on-primary": "#ffffff",
+                        "on-tertiary-fixed-variant": "#5f402a",
+                        "surface-container-lowest": "#ffffff",
+                        "background": "#f8f9fa",
+                        "on-primary-fixed-variant": "#23501e",
+                        "surface-container": "#edeeef",
+                        "on-background": "#191c1d",
+                        "tertiary-fixed": "#ffdcc6",
+                        "inverse-surface": "#2e3132",
+                        "on-secondary-container": "#025881",
+                        "surface-container-high": "#e7e8e9",
+                        "surface-container-highest": "#e1e3e4",
+                        "primary-container": "#2d5a27",
+                        "on-tertiary": "#ffffff",
+                        "on-surface-variant": "#42493e",
+                        "surface-variant": "#e1e3e4",
+                        "surface-bright": "#f8f9fa",
+                        "on-secondary": "#ffffff"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "lg": "48px",
+                        "base": "8px",
+                        "gutter": "24px",
+                        "xs": "4px",
+                        "md": "24px",
+                        "xl": "80px",
+                        "margin-mobile": "16px",
+                        "margin-desktop": "64px",
+                        "sm": "12px"
+                    },
+                    "fontFamily": {
+                        "label-md": ["Work Sans"],
+                        "headline-lg": ["Plus Jakarta Sans"],
+                        "display-lg": ["Plus Jakarta Sans"],
+                        "body-lg": ["Work Sans"],
+                        "headline-md": ["Plus Jakarta Sans"],
+                        "body-md": ["Work Sans"]
+                    },
+                    "fontSize": {
+                        "label-md": ["14px", {"lineHeight": "20px", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                        "headline-lg": ["32px", {"lineHeight": "40px", "fontWeight": "600"}],
+                        "display-lg": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                        "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                        "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .ambient-card-shadow {
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.04);
+            border: 1px solid rgba(79, 50, 29, 0.1);
+        }
+        .hero-gradient {
+            background: linear-gradient(to right, rgba(21, 66, 18, 0.8), rgba(28, 100, 142, 0.7));
+        }
+    </style>
+</head>
+<body class="bg-background text-on-surface font-body-md">
+<!-- TopNavBar -->
+<header class="fixed top-0 w-full z-50 bg-surface/80 dark:bg-surface-container/80 backdrop-blur-md shadow-sm">
+<nav class="max-w-7xl mx-auto flex justify-between items-center px-gutter py-sm">
+<div class="flex items-center gap-xs">
+<span class="material-symbols-outlined text-primary text-3xl">nature_people</span>
+<span class="font-headline-md text-headline-md font-bold text-primary">CleanSkape</span>
+</div>
+<div class="hidden md:flex items-center gap-lg">
+<a class="font-label-md text-label-md text-primary border-b-2 border-primary pb-1" href="#">Home</a>
+<a class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors" href="#">Residential</a>
+<a class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors" href="#">Landscaping</a>
+<a class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors" href="#">Commercial</a>
+<a class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors" href="#">About Us</a>
+</div>
+<div class="flex items-center gap-md">
+<button class="material-symbols-outlined text-on-surface-variant cursor-pointer">search</button>
+<button class="hidden md:block bg-primary text-on-primary px-6 py-2 rounded-full font-label-md transition-all active:scale-95 hover:opacity-90">Get a Quote</button>
+<button class="md:hidden material-symbols-outlined">menu</button>
+</div>
+</nav>
+</header>
+<main class="pt-20">
+<!-- Hero Section -->
+<section class="relative h-[870px] flex items-center overflow-hidden">
+<div class="absolute inset-0 z-0">
+<div class="w-full h-full bg-cover bg-center" data-alt="A panoramic, high-resolution view of a luxurious Kenyan estate at golden hour. On one side, professional gardeners are meticulously shaping a lush, vibrant green tropical garden with flowering bougainvillea. On the other side, through expansive glass windows, the interior shows a pristine, sun-drenched living area being expertly deep-cleaned. The lighting is soft and warm, capturing the 'clean air' and high-end property care atmosphere." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBbaH2zWwpSg5Nm5KuEymq1JnBHto38Mpmus6e7uepDq9s3USiNSN_7qQatxL-ys__COJwtv4MkD1VCrt7Lze06fBUOuxzaeWS4D9RIY9pVzpzLSqdLJidgfXIS1DgzxQG5qdsBueATXwX2OZI_aXgRu0uCKcQi3z8zySj4z2Mby-LpmIlX2pT5W0elFqbS7CQB2oM_2mm2mEQ35IN5crMrXfYS5tkNgCExufjiygosRiG7fmjQbrmjfg')"></div>
+<div class="absolute inset-0 hero-gradient"></div>
+</div>
+<div class="relative z-10 max-w-7xl mx-auto px-gutter w-full">
+<div class="max-w-2xl text-white">
+<span class="inline-block px-4 py-1 rounded-full bg-primary-fixed-dim/20 text-primary-fixed font-label-md mb-md backdrop-blur-sm border border-primary-fixed/30">PREMIUM PROPERTY CARE</span>
+<h1 class="font-display-lg text-display-lg mb-md leading-tight">Mastering the Art of <span class="text-primary-fixed-dim">Pristine Spaces</span> and <span class="text-secondary-fixed-dim">Lush Landscapes</span>.</h1>
+<p class="font-body-lg text-body-lg mb-lg opacity-90">East Africa's premier partner for integrated property maintenance. From deep interior hygiene to architectural garden design, we breathe life into your estate.</p>
+<div class="flex flex-wrap gap-md">
+<button class="bg-primary-container text-on-primary-container px-8 py-4 rounded-xl font-label-md flex items-center gap-sm hover:translate-y-[-2px] transition-transform">
+                            Explore Services <span class="material-symbols-outlined">arrow_forward</span>
+</button>
+<button class="bg-white/10 backdrop-blur-md border border-white/30 text-white px-8 py-4 rounded-xl font-label-md hover:bg-white/20 transition-all">
+                            View Portfolio
+                        </button>
+</div>
+</div>
+</div>
+<!-- Scroll Indicator -->
+<div class="absolute bottom-base left-1/2 -translate-x-1/2 flex flex-col items-center gap-xs opacity-60">
+<span class="font-label-md text-white">Scroll</span>
+<div class="w-[1px] h-12 bg-white/50 relative overflow-hidden">
+<div class="absolute top-0 left-0 w-full h-1/2 bg-white animate-bounce"></div>
+</div>
+</div>
+</section>
+<!-- Service Split Section -->
+<section class="py-xl bg-surface">
+<div class="max-w-7xl mx-auto px-gutter">
+<div class="grid md:grid-cols-2 gap-xl">
+<!-- Landscaping Card -->
+<div class="group relative rounded-xl overflow-hidden ambient-card-shadow transition-all duration-500 hover:scale-[1.01]">
+<div class="aspect-[16/10] overflow-hidden">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="Close-up of a master landscaper's hands carefully pruning a rare ornamental shrub in a modern Kenyan garden setting. The background shows a perfectly manicured lawn and a variety of native East African flora under bright, midday sun. The focus is sharp on the gardening tools and the vibrant textures of the plants, emphasizing professional craftsmanship." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBKKTXSubwg-Y3UW6qx28HhtTZUdl_0vjH3lpDSG20FqJa0gNsPjxki93ZUMktC0MEXuLHf8oZqkT5QbH0l4R1FIaKMyMRWbGZFaHKfZHJdo0f3YjUTkMAxBKqdiUQp3TPF5umwCzdAvw2pyGKjDHg11gVrxcK_-0XC7eEE6r709rG0itAwbpE9A_9gKFJJuhnWPQumZ5Yf1nV2LnIn-9gpq96nxO9OJJjZrJVXLDL5Tz7EbApBXGtgKQ"/>
+</div>
+<div class="p-lg bg-white relative">
+<div class="absolute -top-8 left-lg bg-primary-container text-on-primary-container p-4 rounded-xl shadow-lg">
+<span class="material-symbols-outlined text-3xl">potted_plant</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-primary mt-md mb-sm">Master Landscaping</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-md">Custom garden architecture that respects the local ecosystem while delivering world-class curb appeal.</p>
+<ul class="space-y-sm mb-lg">
+<li class="flex items-center gap-sm font-label-md"><span class="material-symbols-outlined text-primary text-sm">eco</span> Architectural Garden Design</li>
+<li class="flex items-center gap-sm font-label-md"><span class="material-symbols-outlined text-primary text-sm">water_drop</span> Precision Irrigation Systems</li>
+<li class="flex items-center gap-sm font-label-md"><span class="material-symbols-outlined text-primary text-sm">yard</span> Seasonal Estate Grooming</li>
+</ul>
+<a class="text-primary font-label-md flex items-center gap-xs hover:underline" href="#">Learn More <span class="material-symbols-outlined">chevron_right</span></a>
+</div>
+</div>
+<!-- Interior Cleaning Card -->
+<div class="group relative rounded-xl overflow-hidden ambient-card-shadow transition-all duration-500 hover:scale-[1.01]">
+<div class="aspect-[16/10] overflow-hidden">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="A wide shot of a modern, minimalist apartment interior in Nairobi with floor-to-ceiling windows. A professional cleaning team in neat uniforms is using eco-friendly, high-end equipment to polish a marble floor. The atmosphere is crisp and bright, reflecting a standard of medical-grade hygiene and high-end property maintenance." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAKzCGwEzPn5TgthD9-_JMs-iXel9dF-3WVxIjQ58nw8KTT20lOs_EswRJbQm13R6YOumUkOzUz32kZBvK1sd6wZtbCd48c1gkUC3rJwywXc49QuuudQE6F5DcpUhFmU3ka4GG9VrtweOYLHLdFk5Kbt_CJzZNS89dFAq4Zcx3W5vx0ZFgNVw4pRqh4XOAEEt7-UAc2Iy7YGd3HDRzg8Off-GKsM3TRYg-bDz1gPoEaianjWWbmEsrX2Q"/>
+</div>
+<div class="p-lg bg-white relative">
+<div class="absolute -top-8 left-lg bg-secondary-container text-on-secondary-container p-4 rounded-xl shadow-lg">
+<span class="material-symbols-outlined text-3xl">clean_hands</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-secondary mt-md mb-sm">Pristine Interiors</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-md">Deep cleaning protocols that combine medical-grade hygiene with a meticulous eye for luxury finishes.</p>
+<ul class="space-y-sm mb-lg">
+<li class="flex items-center gap-sm font-label-md"><span class="material-symbols-outlined text-secondary text-sm">sanitizer</span> Hospital-Grade Disinfection</li>
+<li class="flex items-center gap-sm font-label-md"><span class="material-symbols-outlined text-secondary text-sm">diamond</span> Luxury Fabric &amp; Stone Care</li>
+<li class="flex items-center gap-sm font-label-md"><span class="material-symbols-outlined text-secondary text-sm">window</span> Specialist Window Treatment</li>
+</ul>
+<a class="text-secondary font-label-md flex items-center gap-xs hover:underline" href="#">Learn More <span class="material-symbols-outlined">chevron_right</span></a>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Why CleanSkape? Section -->
+<section class="py-xl bg-surface-container-low">
+<div class="max-w-7xl mx-auto px-gutter text-center mb-xl">
+<h2 class="font-headline-lg text-headline-lg mb-sm">Why Property Owners Choose Us</h2>
+<div class="w-24 h-1 bg-primary mx-auto rounded-full"></div>
+</div>
+<div class="max-w-7xl mx-auto px-gutter grid grid-cols-2 md:grid-cols-4 gap-md">
+<div class="p-lg bg-white rounded-xl ambient-card-shadow text-center">
+<span class="material-symbols-outlined text-primary text-4xl mb-sm" style="font-variation-settings: 'FILL' 1;">verified_user</span>
+<h4 class="font-headline-md text-headline-md mb-xs">500+</h4>
+<p class="font-label-md text-on-surface-variant">Estates Managed</p>
+</div>
+<div class="p-lg bg-white rounded-xl ambient-card-shadow text-center">
+<span class="material-symbols-outlined text-secondary text-4xl mb-sm" style="font-variation-settings: 'FILL' 1;">public</span>
+<h4 class="font-headline-md text-headline-md mb-xs">3</h4>
+<p class="font-label-md text-on-surface-variant">Regional Hubs</p>
+</div>
+<div class="p-lg bg-white rounded-xl ambient-card-shadow text-center">
+<span class="material-symbols-outlined text-tertiary text-4xl mb-sm" style="font-variation-settings: 'FILL' 1;">compost</span>
+<h4 class="font-headline-md text-headline-md mb-xs">100%</h4>
+<p class="font-label-md text-on-surface-variant">Eco-Friendly Products</p>
+</div>
+<div class="p-lg bg-white rounded-xl ambient-card-shadow text-center">
+<span class="material-symbols-outlined text-primary text-4xl mb-sm" style="font-variation-settings: 'FILL' 1;">group</span>
+<h4 class="font-headline-md text-headline-md mb-xs">24/7</h4>
+<p class="font-label-md text-on-surface-variant">On-Site Response</p>
+</div>
+</div>
+</section>
+<!-- Bento Grid Portfolio -->
+<section class="py-xl bg-white overflow-hidden">
+<div class="max-w-7xl mx-auto px-gutter mb-lg flex flex-col md:flex-row justify-between items-end gap-md">
+<div class="max-w-xl">
+<h2 class="font-headline-lg text-headline-lg mb-sm">Recent Transformations</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">A showcase of our most ambitious property care projects across Kenya, Uganda, and Tanzania.</p>
+</div>
+<div class="flex gap-sm">
+<button class="p-3 rounded-full border border-outline-variant hover:bg-surface-container-low transition-colors"><span class="material-symbols-outlined">west</span></button>
+<button class="p-3 rounded-full bg-primary text-on-primary hover:opacity-90 transition-opacity"><span class="material-symbols-outlined">east</span></button>
+</div>
+</div>
+<div class="max-w-[1440px] mx-auto px-gutter">
+<div class="grid grid-cols-12 grid-rows-2 gap-md h-[700px]">
+<div class="col-span-12 md:col-span-8 row-span-2 relative rounded-xl overflow-hidden group">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="A wide-angle professional shot of a massive, modern office complex garden in Dar es Salaam. The landscaping features geometric pathways, reflection pools, and a variety of drought-resistant indigenous plants. The architecture of the building reflects in the still water, and the overall scene conveys high-end commercial property care and environmental sustainability." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDAVQpsVxvZKuNbYoepphJX61zzXUpeU9SCF5lBl82JSuhCvXa1WdVveNcOiFpWHMmqbn773wXx6hkR-Y1IomGzOmhtPxmWPvMp2LZWuV_QxYXvJGqsfoRPkqTE19FZP3VvaV3YBG64pcSo5_cfbTU_8yzlAqJr_TdxNrYt8CqjP7ku2lkHMn6LgmUE06fnEk6oLC-IksE3ZpphjPJWehkduQgS-_eVNcQp7FUj_E65PMC7wF8HKMcqiw"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-lg">
+<span class="text-white/80 font-label-md">TANZANIA HQ</span>
+<h3 class="text-white font-headline-md">The Waterfront Corporate Gardens</h3>
+</div>
+</div>
+<div class="col-span-12 md:col-span-4 row-span-1 relative rounded-xl overflow-hidden group">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="An interior shot of a luxury boutique hotel lobby in Kampala, Uganda. The focus is on the gleaming mahogany woodwork and sparkling crystal chandeliers that have been deep-cleaned and polished. The room feels incredibly airy and light, with the morning sun casting soft shadows across the pristine surfaces." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAPKVzABbKcWsLsiKTnq7Tr5RO4gfn0HWlHWrMIunDXJa5EDnfp3RaS-UaZcVsP_LM_yQPtOYZ49kUMaMGHiQZzzMipLJodpjRO-QZ0Dzwml1DnjDs_tTU05CsYinmwLumgZM9vtKCC8K5Kvgx4t9W51DOk91mq50A3ryU85vxXCG8tRXzu79jx5R__3sPnZ8GkMJw1N-mJuRedG2o6V7fkzaJH7POuFgoSD0genjP3Spjx5AXKyDiC2A"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-lg">
+<span class="text-white/80 font-label-md">KAMPALA</span>
+<h3 class="text-white font-headline-md">Nile Crest Interior Polish</h3>
+</div>
+</div>
+<div class="col-span-12 md:col-span-4 row-span-1 relative rounded-xl overflow-hidden group">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="A lush residential backyard in Muthaiga, Nairobi, featuring a multi-level garden terrace with a fire pit. The lawn is a vibrant, deep green, perfectly trimmed. Warm garden lighting illuminates the space at twilight, highlighting the textures of the stone walls and various tropical plants. It's a peaceful, high-end sanctuary." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBJrpps5Sii4JTXwZ3IR_w3WcfUB6sZjE9dAHy3n4Xc9DEsMDv31HB6rJeuigzqRVU-sOv9xboqydNqM7WQzxa1qB4ZmgW_8N7xRuQkqwVAdSOoeg-5i-ryQ5QykQsc2zgRiyzvubdFVcms1Nh_iT-NClJwsSAMawWWxNMTH9cKpMctwnxXKL4WUB6_TlI6bhyA1h1q5fbs-794wfK-KgBT7Y9SHGK7jzgKeiuulUT_8VZPKFf7IOA6uQ"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-lg">
+<span class="text-white/80 font-label-md">NAIROBI</span>
+<h3 class="text-white font-headline-md">Muthaiga Private Sanctuary</h3>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Final CTA -->
+<section class="py-xl bg-primary text-on-primary">
+<div class="max-w-7xl mx-auto px-gutter">
+<div class="bg-primary-container p-xl rounded-[2.5rem] relative overflow-hidden flex flex-col items-center text-center">
+<!-- Subtle pattern overlay -->
+<div class="absolute inset-0 opacity-10 pointer-events-none" style="background-image: radial-gradient(circle at 2px 2px, white 1px, transparent 0); background-size: 40px 40px;"></div>
+<div class="relative z-10 max-w-2xl">
+<h2 class="font-display-lg text-display-lg mb-md text-white">Ready for a Property Refresh?</h2>
+<p class="font-body-lg text-body-lg mb-lg opacity-90 text-primary-fixed">Join the most prestigious estates in East Africa and experience the standard of care your property deserves.</p>
+<div class="flex flex-col sm:flex-row gap-md justify-center">
+<button class="bg-white text-primary px-10 py-5 rounded-full font-label-md text-lg hover:bg-secondary-fixed transition-colors">Start Your Transformation</button>
+<button class="bg-transparent border border-white/50 text-white px-10 py-5 rounded-full font-label-md text-lg hover:bg-white/10 transition-colors">Contact Our Team</button>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container-highest dark:bg-inverse-surface py-xl">
+<div class="max-w-7xl mx-auto px-gutter grid grid-cols-1 md:grid-cols-4 gap-xl">
+<!-- Brand Column -->
+<div class="col-span-1 md:col-span-1">
+<div class="flex items-center gap-xs mb-md">
+<span class="material-symbols-outlined text-primary text-3xl">nature_people</span>
+<span class="font-headline-lg text-headline-lg font-bold text-primary">CleanSkape</span>
+</div>
+<p class="font-body-md text-on-surface-variant mb-lg">Dedicated to the elevation of East Africa's properties through environmental stewardship and elite maintenance standards.</p>
+<div class="flex gap-md">
+<a class="w-10 h-10 rounded-full bg-white flex items-center justify-center hover:text-primary transition-colors shadow-sm" href="#"><span class="material-symbols-outlined text-xl">language</span></a>
+<a class="w-10 h-10 rounded-full bg-white flex items-center justify-center hover:text-primary transition-colors shadow-sm" href="#"><span class="material-symbols-outlined text-xl">public</span></a>
+<a class="w-10 h-10 rounded-full bg-white flex items-center justify-center hover:text-primary transition-colors shadow-sm" href="#"><span class="material-symbols-outlined text-xl">mail</span></a>
+</div>
+</div>
+<!-- Regional Offices -->
+<div>
+<h5 class="font-label-md text-primary mb-md">REGIONAL OFFICES</h5>
+<ul class="space-y-sm font-body-md text-on-surface-variant">
+<li class="hover:text-primary cursor-pointer transition-colors">Kenya Office: Nairobi</li>
+<li class="hover:text-primary cursor-pointer transition-colors">Uganda Office: Kampala</li>
+<li class="hover:text-primary cursor-pointer transition-colors">Tanzania Office: Dar es Salaam</li>
+</ul>
+</div>
+<!-- Links -->
+<div>
+<h5 class="font-label-md text-primary mb-md">QUICK LINKS</h5>
+<ul class="space-y-sm font-body-md text-on-surface-variant">
+<li class="hover:text-primary cursor-pointer transition-colors underline decoration-transparent hover:decoration-primary">Residential Care</li>
+<li class="hover:text-primary cursor-pointer transition-colors underline decoration-transparent hover:decoration-primary">Commercial Portfolio</li>
+<li class="hover:text-primary cursor-pointer transition-colors underline decoration-transparent hover:decoration-primary">Sustainability Report</li>
+<li class="hover:text-primary cursor-pointer transition-colors underline decoration-transparent hover:decoration-primary">Careers</li>
+</ul>
+</div>
+<!-- Legal -->
+<div>
+<h5 class="font-label-md text-primary mb-md">LEGAL</h5>
+<ul class="space-y-sm font-body-md text-on-surface-variant">
+<li class="hover:text-primary cursor-pointer transition-colors underline decoration-transparent hover:decoration-primary">Privacy Policy</li>
+<li class="hover:text-primary cursor-pointer transition-colors underline decoration-transparent hover:decoration-primary">Terms of Service</li>
+</ul>
+<div class="mt-lg p-base bg-white/50 rounded-lg border border-outline-variant/30">
+<p class="text-xs text-on-surface-variant italic font-label-md">Registered with the EA Property Association since 2012.</p>
+</div>
+</div>
+</div>
+<div class="max-w-7xl mx-auto px-gutter mt-xl pt-lg border-t border-outline-variant/30 flex flex-col md:flex-row justify-between items-center gap-md">
+<p class="font-body-md text-on-surface-variant text-sm">© 2024 CleanSkape Property Care East Africa. All rights reserved.</p>
+<div class="flex gap-lg">
+<span class="font-label-md text-xs text-on-surface-variant opacity-60">HQ: WESTLANDS, NAIROBI</span>
+</div>
+</div>
+</footer>
+<!-- Floating Action Button (FAB) -->
+<button class="fixed bottom-gutter right-gutter bg-primary text-on-primary w-14 h-14 rounded-full shadow-2xl flex items-center justify-center group active:scale-90 transition-all z-50 overflow-hidden">
+<span class="material-symbols-outlined text-3xl group-hover:scale-110 transition-transform">chat_bubble</span>
+</button>
+<script>
+        // Micro-interactions and subtle scroll effects
+        window.addEventListener('scroll', () => {
+            const header = document.querySelector('header');
+            if (window.scrollY > 50) {
+                header.classList.add('shadow-md');
+                header.classList.remove('shadow-sm');
+            } else {
+                header.classList.add('shadow-sm');
+                header.classList.remove('shadow-md');
+            }
+        });
+
+        // Intersection Observer for fade-in animations
+        const observerOptions = {
+            threshold: 0.1
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('opacity-100', 'translate-y-0');
+                    entry.target.classList.remove('opacity-0', 'translate-y-8');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('section > div').forEach(el => {
+            el.classList.add('transition-all', 'duration-700', 'opacity-0', 'translate-y-8');
+            observer.observe(el);
+        });
+    </script>
+</body></html>
