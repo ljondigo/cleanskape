@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="4 3 62 58" width="62" height="58" role="img" aria-label="Klean Compound">
+  <title>Klean Compound</title>
+  <rect x="9" y="7" width="10" height="50" rx="3.2" fill="#FFFFFF"/>
+  <path d="M19 31 Q21 12 56 6 Q55 30 19 31 Z" fill="#2AA2AD"/>
+  <path d="M24.5 27.8 L48 11.5" stroke="#072341" stroke-width="1.8" stroke-linecap="round" fill="none"/>
+  <path d="M15 37 L49 57" stroke="#FFFFFF" stroke-width="10" stroke-linecap="round" fill="none"/>
+  <path d="M57 36 L58.2 39.3 L61.5 40.5 L58.2 41.7 L57 45 L55.8 41.7 L52.5 40.5 L55.8 39.3 Z" fill="#58B6BC"/>
+</svg>

@@ -40,7 +40,7 @@ export async function notifyNewLead(lead) {
     await t.sendMail({
       from: process.env.SMTP_USER || process.env.NOTIFY_EMAIL,
       to: process.env.NOTIFY_EMAIL,
-      subject: `New ${lead.type} lead from ${lead.name} — CleanSkape website`,
+      subject: `New ${lead.type} lead from ${lead.name} — Klean Compound website`,
       text: lines.join('\n'),
     });
   } catch (err) {

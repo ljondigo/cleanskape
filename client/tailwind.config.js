@@ -1,64 +1,108 @@
 /** @type {import('tailwindcss').Config} */
+
+/**
+ * Klean Compound brand palette.
+ * Values were sampled from the supplied business card (average of each colour
+ * cluster), then adjusted only where needed for WCAG contrast:
+ *   navy   #072341  card background / wordmark navy
+ *   teal   #2AA2AD  card accent / swooshes
+ *   teal-* lighter / deeper variations present on the card
+ *   ink    #0E7A87  teal darkened for text on white (5.0:1 on #FFF)
+ *
+ * This is the ONLY place raw HEX values for brand colours live. Components use
+ * the semantic tokens below (primary, secondary, surface-*, ...) and the CSS in
+ * index.css reads them through theme().
+ */
+const brand = {
+  navy: '#072341',
+  navyLight: '#0F3659', // raised navy surfaces / hover on navy
+  navyDeep: '#05192F', // pressed states, footer base
+  teal: '#2AA2AD',
+  tealLight: '#58B6BC',
+  tealDeep: '#19909E',
+  tealInk: '#0E7A87', // teal that is safe for text on light backgrounds
+  tealTint: '#D9F0F2',
+  tealMist: '#EAF6F7',
+  slate: '#4A5E70', // secondary text
+  slateLight: '#7A8D9A',
+  white: '#FFFFFF',
+  mist: '#F3F7F7', // soft neutral background
+};
+
 export default {
   content: ['./index.html', './src/**/*.{js,jsx}'],
   darkMode: 'class',
   theme: {
     extend: {
       colors: {
-        'inverse-primary': '#a1d494',
-        'on-error-container': '#93000a',
-        'on-tertiary-fixed': '#2d1604',
-        'on-tertiary': '#ffffff',
-        'surface-container-highest': '#e1e3e4',
-        'surface-variant': '#e1e3e4',
-        surface: '#f8f9fa',
-        'inverse-surface': '#2e3132',
-        'secondary-fixed-dim': '#90cdfd',
-        tertiary: '#4f321d',
-        'on-tertiary-container': '#e6ba9d',
-        'on-secondary-fixed': '#001e30',
-        'on-primary-fixed-variant': '#23501e',
-        'tertiary-container': '#694932',
-        'surface-dim': '#d9dadb',
-        'secondary-fixed': '#cae6ff',
-        'on-error': '#ffffff',
-        'on-tertiary-fixed-variant': '#5f402a',
-        outline: '#72796e',
-        primary: '#154212',
-        'secondary-container': '#90cdfd',
-        'primary-fixed-dim': '#a1d494',
-        'error-container': '#ffdad6',
-        'on-surface-variant': '#42493e',
-        'primary-container': '#2d5a27',
-        'surface-container': '#edeeef',
-        'on-secondary-container': '#025881',
-        'on-primary-container': '#9dd090',
-        'on-background': '#191c1d',
-        'surface-tint': '#3b6934',
-        'surface-bright': '#f8f9fa',
-        'on-primary-fixed': '#002201',
-        'tertiary-fixed-dim': '#eabda0',
-        'on-secondary': '#ffffff',
+        brand,
+
+        // ---- Semantic tokens (names kept from the original design system) ----
+        // Primary = deep navy: headings, nav, footer, primary buttons
+        primary: brand.navy,
+        'on-primary': brand.white,
+        'primary-container': brand.navyLight,
+        'on-primary-container': '#BFE7EA',
+        'primary-fixed': '#BFE7EA',
+        'primary-fixed-dim': brand.tealLight,
+        'on-primary-fixed': brand.navy,
+        'on-primary-fixed-variant': brand.navyLight,
+        'inverse-primary': brand.tealLight,
+
+        // Secondary = teal: actions, highlights, icons, links
+        secondary: brand.tealInk,
+        'on-secondary': brand.white,
+        'secondary-container': brand.teal,
+        'on-secondary-container': brand.navy,
+        'secondary-fixed': brand.tealTint,
+        'secondary-fixed-dim': brand.tealLight,
+        'on-secondary-fixed': brand.navy,
+        'on-secondary-fixed-variant': brand.tealInk,
+
+        // Tertiary = slate blue: quiet supporting accents
+        tertiary: '#3D5A73',
+        'on-tertiary': brand.white,
+        'tertiary-container': '#26405A',
+        'on-tertiary-container': '#9CB4C8',
+        'tertiary-fixed': '#E3EBF1',
+        'tertiary-fixed-dim': '#C3D2DE',
+        'on-tertiary-fixed': brand.navy,
+        'on-tertiary-fixed-variant': '#26405A',
+
+        // Surfaces: white-dominant with a soft cool neutral
+        background: brand.white,
+        'on-background': '#0A2036',
+        surface: brand.white,
+        'surface-bright': brand.white,
+        'surface-dim': '#D3DDDF',
+        'surface-tint': brand.tealDeep,
+        'surface-container-lowest': brand.white,
+        'surface-container-low': brand.mist,
+        'surface-container': '#EAF1F2',
+        'surface-container-high': '#E1EAEC',
+        'surface-container-highest': '#D8E3E6',
+        'surface-variant': '#C9D6DE',
+        'on-surface': '#0A2036',
+        'on-surface-variant': brand.slate,
+        'inverse-surface': brand.navy,
+        'inverse-on-surface': '#EAF1F2',
+
+        // Lines
+        outline: brand.slateLight,
+        'outline-variant': '#D3DEE2',
+
+        // Feedback
         error: '#ba1a1a',
-        'on-primary': '#ffffff',
-        'tertiary-fixed': '#ffdcc6',
-        'outline-variant': '#c2c9bb',
-        'surface-container-high': '#e7e8e9',
-        'inverse-on-surface': '#f0f1f2',
-        'surface-container-low': '#f3f4f5',
-        background: '#f8f9fa',
-        'on-secondary-fixed-variant': '#004b70',
-        'on-surface': '#191c1d',
-        secondary: '#1c648e',
-        'surface-container-lowest': '#ffffff',
-        'primary-fixed': '#bcf0ae',
+        'on-error': '#ffffff',
+        'error-container': '#ffdad6',
+        'on-error-container': '#93000a',
       },
       borderRadius: {
         DEFAULT: '0.25rem',
         lg: '0.5rem',
-        xl: '0.75rem',
-        '2xl': '1rem',
-        '3xl': '1.5rem',
+        xl: '0.625rem',
+        '2xl': '0.875rem',
+        '3xl': '1rem',
         full: '9999px',
       },
       spacing: {

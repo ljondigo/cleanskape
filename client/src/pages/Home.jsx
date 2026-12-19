@@ -48,9 +48,9 @@ export default function Home() {
     <>
       <Hero
         badge="EAST AFRICA'S TRUSTED PARTNER"
-        title="Premier Property Care Across East Africa"
-        subtitle="Professional Cleaning & Landscaping Services in Kenya & Beyond. We transform environments into refreshing, sustainable sanctuaries."
-        image="https://lh3.googleusercontent.com/aida-public/AB6AXuBbaH2zWwpSg5Nm5KuEymq1JnBHto38Mpmus6e7uepDq9s3USiNSN_7qQatxL-ys__COJwtv4MkD1VCrt7Lze06fBUOuxzaeWS4D9RIY9pVzpzLSqdLJidgfXIS1DgzxQG5qdsBueATXwX2OZI_aXgRu0uCKcQi3z8zySj4z2Mby-LpmIlX2pT5W0elFqbS7CQB2oM_2mm2mEQ35IN5crMrXfYS5tkNgCExufjiygosRiG7fmjQbrmjfg"
+        title="Cleaning & Landscaping, Done Right From Doorstep to Compound"
+        subtitle="Klean Compound Property Care looks after the inside and outside of your home, estate or business across Kenya and East Africa."
+        image="https://lh3.googleusercontent.com/aida-public/AB6AXuBw5iwA36laJjEOiEGQvJeN6FJGzsA6oO0CSie8efdJYK41HksycRhkUtlC24HzpjaR4di8KVOtn5C0VvbD2pbw7FHOaEC34f6eKUbOacCqTCnatEdSUZNlj44xIATWEkFK4N7s_qMTEOdM_SKSVY2-OmCIw98zBWNPu_fdDyrdpcUG5h1SqxGaNCiv7vY3ZBXHxVI4SgsXGS_z7JNrTiT9lv33I6D1P_H1l9VW_RXwlbO9SEvnNMTQkQ"
         primaryCta={{ label: 'Book a Service', href: '/contact' }}
         secondaryCta={{ label: 'Our Services', href: '#services' }}
       />
@@ -61,7 +61,7 @@ export default function Home() {
           <div className="md:col-span-7 space-y-md">
             <h2 className="font-headline-lg text-headline-lg text-primary">Eco-Friendly Excellence in Property Care</h2>
             <p className="font-body-lg text-on-surface-variant leading-relaxed">
-              CleanSkape is more than a service provider; we are custodians of your property's health and beauty.
+              Klean Compound is more than a service provider; we are custodians of your property's health and beauty.
               Operating across Kenya and the wider East African region, we blend sophisticated interior hygiene with
               rugged, beautiful landscaping.
             </p>
@@ -86,11 +86,11 @@ export default function Home() {
               </div>
             </div>
           </div>
-          <div className="md:col-span-5 relative min-h-[300px] rounded-xl overflow-hidden shadow-xl">
+          <div className="md:col-span-5 relative min-h-[300px] rounded-xl overflow-hidden ambient-card-shadow">
             <img
               className="absolute inset-0 w-full h-full object-cover"
               src="https://lh3.googleusercontent.com/aida-public/AB6AXuBH7UOdKPW-5Tu40sR0vfBFnEwzNjyW2_8K0V7mnSfWhJOI8m4Otq6Aue0oOQKWVis-ghdmv3HoWgkgVxUYN189dUN0S2GSh_L8vTvvKAvqB0KkJ32WFFzPD1q11UUJCujCXgJyQN1tfDXaSCAJjAbs4n6uIzY3AzUOaYlGiyIIDbf_tmf9i6WjWrxY2Uf4BhmGcQyQRptYoykyrehxQtBpqlq_8Yh8SosubkvuE_rU5Dmy40rDhtTbxw"
-              alt="A CleanSkape team member cleaning a corporate lobby"
+              alt="A Klean Compound team member cleaning a corporate lobby"
             />
           </div>
         </div>
@@ -131,11 +131,11 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Why CleanSkape */}
+      {/* Why Klean Compound */}
       <section className="py-xl px-margin-mobile md:px-margin-desktop max-w-7xl mx-auto">
         <div className="flex flex-col md:flex-row gap-xl items-center">
           <div className="w-full md:w-1/2">
-            <h2 className="font-headline-lg text-headline-lg text-primary mb-md">Why CleanSkape?</h2>
+            <h2 className="font-headline-lg text-headline-lg text-primary mb-md">Why Klean Compound?</h2>
             <p className="font-body-lg text-on-surface-variant mb-xl">
               We set the benchmark for property care in East Africa through a commitment to three core pillars.
             </p>
@@ -159,7 +159,7 @@ export default function Home() {
                 <img className="w-full h-full object-cover" alt="Planting a young tree" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDbHLKI6adn0IvQZ7YGUoaS5vYn-z-q3vhxsuANOawhcAMRHPzLN5qAFCvratD5UZEE_sui3BKFdGl5F17vArFQnHgTUPLJzKnGw-6RCEtw1Mj-Osv_9QcfFT-jjuhKcu92CMdcPMb_Wb3ITNzyA5aUN-mI5vEy5kBgIzmgoRSn6_Xxp_2hUe3otmEaL9_PKMr6Bbpf1mlQH6muHn60897d04BgMCVxcI_n4uoDiLElnic7MUgQftLe3w" />
               </div>
               <div className="rounded-xl overflow-hidden h-52 md:h-64 ambient-shadow">
-                <img className="w-full h-full object-cover" alt="Modern office building with landscaped grounds" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDLf3ubkucY5Y1iisjNvVGz7Kmh6r_-rtVELNMXhykC00FT-qKk8W0oDnnMMNxPY8TOWjx_cMfFPcYC5deeQ7dmMAWF85T_2QFzfArt7kh-eavoDouiquPsNlFmAENTUdkO3ZQ9dKN-2OqS1uXegLKXX6eiHF-ipcoTpmXFUtrSmwmD7bjTfQdyKmkK627k2yG1HsFzp2Dctvu1w70AXF7NjzqwZZpQnw-342X4KlvD7OCBG0VPfDbV8Q" />
+                <img className="w-full h-full object-cover" alt="Modern office building with landscaped grounds" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDAVQpsVxvZKuNbYoepphJX61zzXUpeU9SCF5lBl82JSuhCvXa1WdVveNcOiFpWHMmqbn773wXx6hkR-Y1IomGzOmhtPxmWPvMp2LZWuV_QxYXvJGqsfoRPkqTE19FZP3VvaV3YBG64pcSo5_cfbTU_8yzlAqJr_TdxNrYt8CqjP7ku2lkHMn6LgmUE06fnEk6oLC-IksE3ZpphjPJWehkduQgS-_eVNcQp7FUj_E65PMC7wF8HKMcqiw" />
               </div>
             </div>
             <div className="space-y-md pt-lg">
@@ -175,16 +175,16 @@ export default function Home() {
       </section>
 
       {/* Recent Projects */}
-      <section className="py-xl bg-inverse-surface">
+      <section className="py-xl bg-surface-container-low">
         <div className="px-margin-mobile md:px-margin-desktop max-w-7xl mx-auto">
           <div className="flex flex-col md:flex-row justify-between items-end mb-xl gap-md">
             <div>
-              <h2 className="font-headline-lg text-headline-lg text-primary-fixed mb-sm">Recent Projects</h2>
-              <p className="font-body-lg text-surface-variant max-w-xl">
+              <h2 className="font-headline-lg text-headline-lg text-primary mb-sm">Recent Projects</h2>
+              <p className="font-body-lg text-on-surface-variant max-w-xl">
                 Witness the transformation of properties across Kenya into pristine environments.
               </p>
             </div>
-            <button className="border-2 border-primary-fixed text-primary-fixed font-label-md px-lg py-sm rounded-lg hover:bg-primary-fixed hover:text-primary transition-all">
+            <button className="border border-primary text-primary font-label-md px-lg py-sm rounded-lg hover:bg-primary hover:text-on-primary transition-colors">
               View All Work
             </button>
           </div>
@@ -198,20 +198,18 @@ export default function Home() {
 
       {/* Final CTA */}
       <section className="py-xl px-margin-mobile md:px-margin-desktop max-w-7xl mx-auto text-center">
-        <div className="bg-primary-container p-lg md:p-xl rounded-3xl relative overflow-hidden">
-          <div className="absolute -top-24 -right-24 w-64 h-64 bg-primary rounded-full opacity-20 blur-3xl" />
-          <div className="absolute -bottom-24 -left-24 w-64 h-64 bg-secondary-container rounded-full opacity-20 blur-3xl" />
-          <h2 className="font-display-lg text-[32px] md:text-display-lg text-on-primary-container mb-md relative z-10">
+        <div className="bg-primary p-lg md:p-xl rounded-2xl relative overflow-hidden border-b-4 border-brand-teal">
+          <h2 className="font-display-lg text-[32px] md:text-display-lg text-white mb-md relative z-10">
             Ready for a Property Refresh?
           </h2>
-          <p className="font-body-lg text-on-primary-container/80 mb-xl max-w-xl mx-auto relative z-10">
-            Join hundreds of property owners in East Africa who trust CleanSkape for sustainable, premium care.
+          <p className="font-body-lg text-white/80 mb-xl max-w-xl mx-auto relative z-10">
+            Join hundreds of property owners in East Africa who trust Klean Compound for sustainable, premium care.
           </p>
           <div className="flex flex-col sm:flex-row justify-center gap-md relative z-10">
-            <Link to="/contact" className="bg-primary text-on-primary font-label-md px-xl py-md rounded-lg shadow-xl hover:bg-primary/90 transition-all active:scale-95">
+            <Link to="/contact" className="bg-brand-teal text-primary font-bold font-label-md px-xl py-md rounded-lg hover:bg-brand-tealLight transition-colors active:scale-95">
               Get a Custom Quote
             </Link>
-            <Link to="/contact" className="bg-surface-container-lowest text-primary font-label-md px-xl py-md rounded-lg shadow-xl hover:bg-white transition-all active:scale-95">
+            <Link to="/contact" className="border border-white/50 text-white font-label-md px-xl py-md rounded-lg hover:bg-white hover:text-primary transition-colors active:scale-95">
               Schedule a Visit
             </Link>
           </div>

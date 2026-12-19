@@ -31,7 +31,7 @@ const services = [
 
 const testimonials = [
   {
-    quote: "CleanSkape transformed my home. After the post-renovation cleaning, there wasn't a speck of dust left anywhere. Highly recommended!",
+    quote: "Klean Compound transformed my home. After the post-renovation cleaning, there wasn't a speck of dust left anywhere. Highly recommended!",
     name: 'Sarah Jenkins',
     role: 'Nairobi Resident',
   },
@@ -143,7 +143,7 @@ export default function Residential() {
 
       {/* Final CTA */}
       <section className="mb-xl px-margin-mobile md:px-margin-desktop max-w-7xl mx-auto">
-        <div className="bg-primary rounded-[32px] p-lg md:p-[64px] text-center text-on-primary overflow-hidden relative">
+        <div className="bg-primary rounded-2xl p-lg md:p-[64px] border-b-4 border-brand-teal text-center text-on-primary overflow-hidden relative">
           <div
             className="absolute inset-0 opacity-10 pointer-events-none"
             style={{ backgroundImage: 'radial-gradient(circle at 2px 2px, white 1px, transparent 0)', backgroundSize: '40px 40px' }}
@@ -151,11 +151,11 @@ export default function Residential() {
           <div className="relative z-10">
             <h2 className="font-display-lg text-[32px] md:text-display-lg mb-md">Ready for a Cleaner Home?</h2>
             <p className="font-body-lg mb-lg opacity-90 max-w-xl mx-auto">
-              Join hundreds of satisfied homeowners across the city who trust CleanSkape for their property care.
+              Join hundreds of satisfied homeowners across the city who trust Klean Compound for their property care.
             </p>
             <a
               href="#booking"
-              className="inline-block bg-secondary-container text-on-secondary-container px-xl py-md rounded-xl font-headline-md hover:scale-105 transition-all shadow-xl"
+              className="inline-block bg-brand-teal text-primary font-bold px-xl py-md rounded-lg font-headline-md hover:bg-brand-tealLight transition-colors"
             >
               Get a Free Quote
             </a>

@@ -1,6 +1,6 @@
-# CleanSkape Property Care — Website
+# Klean Compound Property Care - Website
 
-A MERN-stack business website for CleanSkape, built from the Stitch design mockups in
+A MERN-stack business website for Klean Compound Property Care, built from the Stitch design mockups in
 `stitch_cleanskape_property_care_website/` (kept in this repo as the original design reference).
 
 ## Stack
@@ -52,3 +52,10 @@ See [DEPLOY.md](DEPLOY.md) for step-by-step instructions (client on Vercel, serv
   `client/src/pages/*.jsx` when ready.
 - There's no admin UI or authentication — leads are written to MongoDB only. Query them directly
   (e.g. via `mongosh` or MongoDB Compass) or connect a BI/CRM tool to the `leads` collection.
+
+## Brand
+
+Official name: **Klean Compound Property Care** (short brand: **Klean Compound**).
+Palette (sampled from the supplied business card) lives only in `client/tailwind.config.js` under `brand`:
+navy `#072341`, teal `#2AA2AD`, light teal `#58B6BC`, deep teal `#19909E`, teal-ink `#0E7A87` (text-safe teal), soft neutral `#F3F7F7`.
+Logo assets are in `client/public/brand/` (horizontal + icon, light/dark SVG) and `client/public/favicon.svg`.

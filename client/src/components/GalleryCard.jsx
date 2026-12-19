@@ -6,8 +6,8 @@ export default function GalleryCard({ image, eyebrow, title, aspect = 'aspect-sq
         src={image}
         alt={title}
       />
-      <div className="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent flex flex-col justify-end p-lg">
-        {eyebrow && <span className="text-primary-fixed font-label-md">{eyebrow}</span>}
+      <div className="absolute inset-0 bg-gradient-to-t from-brand-navy/90 via-brand-navy/30 to-transparent flex flex-col justify-end p-lg">
+        {eyebrow && <span className="text-brand-tealLight font-label-md">{eyebrow}</span>}
         <h4 className="font-headline-md text-white">{title}</h4>
       </div>
     </div>

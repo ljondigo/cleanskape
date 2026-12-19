@@ -1,3 +1,5 @@
+import WaveDivider from './WaveDivider.jsx';
+
 export default function Hero({
   badge,
   title,
@@ -6,6 +8,7 @@ export default function Hero({
   primaryCta,
   secondaryCta,
   minHeight = 'min-h-[640px] md:min-h-[760px]',
+  waveClass = 'text-white',
 }) {
   return (
     <section className={`relative ${minHeight} flex items-center overflow-hidden`}>
@@ -32,7 +35,7 @@ export default function Hero({
             {primaryCta && (
               <a
                 href={primaryCta.href}
-                className="bg-primary-container text-on-primary-container px-lg py-md rounded-xl font-label-md flex items-center gap-xs hover:translate-y-[-2px] transition-transform"
+                className="bg-brand-teal text-primary px-lg py-md rounded-lg font-label-md font-bold flex items-center gap-xs hover:bg-brand-tealLight transition-colors"
               >
                 {primaryCta.label}
                 <span className="material-symbols-outlined text-[20px]">arrow_forward</span>
@@ -41,7 +44,7 @@ export default function Hero({
             {secondaryCta && (
               <a
                 href={secondaryCta.href}
-                className="bg-white/10 backdrop-blur-md border border-white/30 text-white px-lg py-md rounded-xl font-label-md hover:bg-white/20 transition-all"
+                className="border border-white/50 text-white px-lg py-md rounded-lg font-label-md hover:bg-white hover:text-primary transition-colors"
               >
                 {secondaryCta.label}
               </a>
@@ -49,6 +52,7 @@ export default function Hero({
           </div>
         </div>
       </div>
+      <WaveDivider className={waveClass} />
     </section>
   );
 }

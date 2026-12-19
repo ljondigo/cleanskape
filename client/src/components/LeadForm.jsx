@@ -51,7 +51,7 @@ export default function LeadForm({
   }
 
   return (
-    <div className={`bg-surface-container-lowest p-lg rounded-xl shadow-2xl border border-outline-variant/30 ${className}`}>
+    <div className={`bg-surface-container-lowest p-lg rounded-xl ambient-card-shadow ${className}`}>
       {title && <h3 className="font-headline-md text-headline-md text-primary mb-sm">{title}</h3>}
       {description && <p className="font-body-md text-on-surface-variant mb-lg">{description}</p>}
 

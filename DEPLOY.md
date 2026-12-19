@@ -1,4 +1,4 @@
-# Deploying CleanSkape
+# Deploying Klean Compound
 
 Client (React/Vite) → **Vercel**. Server (Express/Mongoose) → **Render** (or Railway/Fly.io — any host
 that runs a long-lived Node process works the same way). They're deployed separately; Vercel does not

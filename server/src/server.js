@@ -19,7 +19,7 @@ async function start() {
 
   const app = createApp();
   app.listen(PORT, () => {
-    console.log(`CleanSkape API listening on http://localhost:${PORT}`);
+    console.log(`Klean Compound API listening on http://localhost:${PORT}`);
   });
 }
 

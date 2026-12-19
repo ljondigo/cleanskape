@@ -1,13 +1,14 @@
 import { Link } from 'react-router-dom';
+import WaveDivider from '../components/WaveDivider.jsx';
 
 const transformations = [
   {
-    image: 'https://lh3.googleusercontent.com/aida-public/AB6AXuBCFtYhWlPx1ppoU_kSUBDHMhKkajgnGdgsLoVxhvnua4NSdrb3iGvXC1shBCyCeRsIvBdPb-yihamvHZcclZ4MalWI0CVK3Zc8Fqfj1IRSVUaTml8p2MCSi4BVNmz4FgyajvdJlk8klaWzIvXVwu3C3kaDKUJ8UcupxBJNkRfnYfS2me_ZFv4wzBKXmt2fp3c9WRny3R5ssq4VnywuF33VZn6qHGZvTcZUUpsXmAr-Rc9QAy2_85_89w',
+    image: 'https://lh3.googleusercontent.com/aida-public/AB6AXuCWrVplLjmse773akjrbRL0TEVm2Fgip6_7R59cpAX89rdZBjh3x29zsjoeHffjkmb5-dNTGv1gs4Gkh6OxnkJ7i8ZxsANyOywVtp8zHvzXQCU_AdavKophGtIwTc6G_3eJzy4qo9yPkGDBKRjiKpVvxykjmhtkOCAtQarUQIM98ycKYwVOFzgyBH9Lzl2V5vYnJdDCPCvVGh8rqcdNY05UmyPV7ipEJ0BVi2Mqw0bZ3oI9QWYKCcptKQ',
     tag: 'Karen Residence',
     title: 'Coastal Tropical Theme',
   },
   {
-    image: 'https://lh3.googleusercontent.com/aida-public/AB6AXuDcSnCbQY3-tZo_s8p7wPUIGWncTl4E7pbQjsVy9vvsemKCWeW62Mg-bVLbrj06usMqVHdWy7LUaRlE_MrXpo7XlWikeUEXwDtsCR2jNV36_FHfwU0REeRK2a9EjnJynddBgbKLOvO1tzicpbhURVezG4wPk8uHLrlIfTYPhCAtWvi56EX6kp3mpfI5e6jB_IA3MJy0Eh7UjuGjhY8xMmhPtJu_7YN459Ss9MiF-BTXa6ENSzYKgJyuDg',
+    image: 'https://lh3.googleusercontent.com/aida-public/AB6AXuCaGs1QgJwcmRKP1BE_P6IPu0jMekwcLu9mJAE4jOAKtlYo12-Yvb_W1QUYCE22kbgEqImP9Un3dYqbS5uWrHgXazyHN6pEWVff9XODtOhvEpc_1q-7n3fIJoP0hU8iymJK_K0vjp4BNXzfVytKrIXPJB1c-qdepvHyNWVv1jy3OSyCM-LaIELCBv-fBF3pt4FSJ1XoAvMiwT0cziQ-nvg01jXvq4i4en1B5ySlARsGkIcckageg-P0yA',
     tag: 'Nairobi Business Park',
     title: 'Modern Commercial Lawn',
   },
@@ -21,33 +22,34 @@ export default function Landscaping() {
         <div className="absolute inset-0 z-0">
           <div
             className="w-full h-full bg-cover bg-center"
-            style={{ backgroundImage: "url('https://lh3.googleusercontent.com/aida-public/AB6AXuCAqgJCAE7ACmzaHROP8LqHPMlj2EfjLYiCb7BJpjuRG9d-6Av0W_5lmnupKXpnqkSu4NkcUKySMYm3_OkC_K5znsBAVsQZ_Ko5Lowf2PapJZ41Olo0kM65pa0Y27Mzrfgl1NwNKntsvW7mVZ9sBTPGrbZWLygT-mSj61q2Z1KhkG478cyejzlH0jil4wpVfWzLfClo1wx77I3JhwEWTPwQpksdWiFq5o1fYFug8gXmCb46h-gBVSJ5Cw')" }}
+            style={{ backgroundImage: "url('https://lh3.googleusercontent.com/aida-public/AB6AXuBKUJBGFfQs8mMUYuLdG3D3vIL04788EOAqBykpXXQMeRVfqYODbkVAoEFQGoe3-gH1jRPkoonYRAzJjhhreU6ByW4XLA5k6oQYP-g8rCsKrqwyqrmol93YUuGV3hDvh98oui7ITsb8CTYMVvI2TeuxPWBtj4Z24sRB_PYJ7IohK-SjWZ30oiVHwnsXo0i9RxwVLgF2IDYH0lqnwP_2zw3haYCQl8niMc46UrMZDds5XsCr0olIXBQ9qw')" }}
           />
-          <div className="absolute inset-0 bg-gradient-to-r from-background/80 via-background/40 to-transparent" />
+          <div className="absolute inset-0 hero-gradient" />
         </div>
         <div className="relative z-10 px-margin-mobile md:px-margin-desktop max-w-7xl mx-auto w-full">
           <div className="max-w-2xl space-y-md">
-            <span className="inline-block px-sm py-xs bg-primary-fixed text-on-primary-fixed rounded-full font-label-md uppercase tracking-widest text-xs">
+            <span className="inline-block px-sm py-xs bg-white/10 text-primary-fixed-dim border border-white/20 rounded-full font-label-md uppercase tracking-widest text-xs">
               Premium Garden Care
             </span>
-            <h1 className="font-display-lg text-[32px] md:text-[64px] leading-tight text-primary">
+            <h1 className="font-display-lg text-[32px] md:text-[64px] leading-tight text-white">
               Innovative Landscaping & Garden Design
             </h1>
-            <p className="font-body-lg text-on-surface-variant md:max-w-lg">
+            <p className="font-body-lg text-white/90 md:max-w-lg">
               Transforming Kenyan outdoor spaces into serene, sustainable sanctuaries with expert design and precision
               maintenance.
             </p>
             <div className="flex flex-wrap gap-md pt-sm">
-              <a href="#contact" className="bg-primary text-on-primary px-lg py-md rounded-xl font-label-md transition-all hover:scale-[1.02] active:scale-95 shadow-lg flex items-center gap-base">
+              <a href="#contact" className="bg-brand-teal text-primary font-bold px-lg py-md rounded-lg font-label-md transition-colors hover:bg-brand-tealLight active:scale-95 flex items-center gap-base">
                 Get a Landscaping Quote
                 <span className="material-symbols-outlined">arrow_forward</span>
               </a>
-              <a href="#gallery" className="border-2 border-secondary text-secondary bg-transparent px-lg py-md rounded-xl font-label-md transition-all hover:bg-secondary/5 flex items-center gap-base">
+              <a href="#gallery" className="border border-white/50 text-white px-lg py-md rounded-lg font-label-md transition-colors hover:bg-white hover:text-primary flex items-center gap-base">
                 View Portfolio
               </a>
             </div>
           </div>
         </div>
+        <WaveDivider className="text-white" />
       </section>
 
       {/* Services Bento */}
@@ -167,16 +169,16 @@ export default function Landscaping() {
           <div className="grid grid-cols-1 md:grid-cols-2 gap-lg">
             {transformations.map((t) => (
               <div key={t.title} className="relative group cursor-pointer">
-                <div className="relative h-[320px] md:h-[400px] rounded-xl overflow-hidden shadow-lg">
+                <div className="relative h-[320px] md:h-[400px] rounded-xl overflow-hidden ambient-card-shadow">
                   <img className="w-full h-full object-cover" alt={t.title} src={t.image} />
-                  <div className="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent flex items-end p-lg">
+                  <div className="absolute inset-0 bg-gradient-to-t from-brand-navy/85 via-brand-navy/20 to-transparent flex items-end p-lg">
                     <div>
-                      <span className="text-white font-label-md bg-primary-container px-sm py-xs rounded-full text-xs">{t.tag}</span>
+                      <span className="text-white font-label-md bg-brand-teal !text-primary px-sm py-xs rounded-full text-xs">{t.tag}</span>
                       <h4 className="text-white font-headline-md mt-xs">{t.title}</h4>
                     </div>
                   </div>
                   <div className="absolute top-md left-md bg-white/90 backdrop-blur-sm px-sm py-xs rounded shadow text-[10px] font-bold uppercase tracking-widest text-primary">
-                    After CleanSkape Care
+                    After Klean Compound Care
                   </div>
                 </div>
               </div>
@@ -187,7 +189,7 @@ export default function Landscaping() {
 
       {/* Final CTA */}
       <section id="contact" className="py-xl px-margin-mobile md:px-margin-desktop">
-        <div className="max-w-7xl mx-auto bg-primary rounded-3xl p-lg md:p-xl relative overflow-hidden">
+        <div className="max-w-7xl mx-auto bg-primary rounded-2xl p-lg md:p-xl relative overflow-hidden border-b-4 border-brand-teal">
           <div className="absolute top-0 right-0 w-1/3 h-full opacity-10 pointer-events-none">
             <span className="material-symbols-outlined text-[200px] md:text-[300px] -mr-32 -mt-16" style={{ fontVariationSettings: "'FILL' 1" }}>
               eco
@@ -196,13 +198,13 @@ export default function Landscaping() {
           <div className="relative z-10 flex flex-col md:flex-row items-center justify-between gap-lg">
             <div className="text-center md:text-left max-w-xl">
               <h2 className="font-display-lg text-on-primary text-[28px] md:text-[48px]">Ready to revitalize your outdoor space?</h2>
-              <p className="font-body-lg text-primary-fixed mt-md">Schedule a free on-site consultation with our expert landscape designers today.</p>
+              <p className="font-body-lg text-white/80 mt-md">Schedule a free on-site consultation with our expert landscape designers today.</p>
             </div>
             <div className="flex flex-col sm:flex-row gap-md">
-              <Link to="/contact" className="bg-primary-fixed text-on-primary-fixed px-lg py-md rounded-xl font-label-md text-lg transition-all hover:scale-105 active:scale-95 shadow-lg">
+              <Link to="/contact" className="bg-brand-teal text-primary font-bold px-lg py-md rounded-lg font-label-md text-lg transition-colors hover:bg-brand-tealLight active:scale-95">
                 Get a Landscaping Quote
               </Link>
-              <Link to="/about" className="bg-white/10 text-white border border-white/20 px-lg py-md rounded-xl font-label-md text-lg backdrop-blur-md transition-all hover:bg-white/20">
+              <Link to="/about" className="text-white border border-white/50 px-lg py-md rounded-lg font-label-md text-lg transition-colors hover:bg-white hover:text-primary">
                 Our Process
               </Link>
             </div>

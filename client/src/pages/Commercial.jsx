@@ -7,6 +7,7 @@ export default function Commercial() {
   return (
     <>
       <Hero
+        waveClass="text-surface-container-low"
         badge="PREMIUM FACILITY SOLUTIONS"
         title="Comprehensive Commercial Property Care"
         subtitle="Elevating East Africa's corporate environments through meticulous interior sanitation and sustainable exterior landscaping. We define the standard for regional excellence."
@@ -38,7 +39,7 @@ export default function Commercial() {
                 ))}
               </div>
             </div>
-            <div className="rounded-xl overflow-hidden shadow-xl h-64 md:h-96 ambient-card-shadow">
+            <div className="rounded-xl overflow-hidden h-64 md:h-96 ambient-card-shadow">
               <img
                 className="w-full h-full object-cover"
                 alt="Map of East Africa regional network"
